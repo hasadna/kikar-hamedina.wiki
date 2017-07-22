@@ -1,6 +1,6 @@
 # Welcome to the kikar-hamedina wiki!
 
-## Resources:
+## Resources
 
 ### Re:Dash (Web-based SQL Interface)
 - [Sample Queries on our Re:Dash](http://data.obudget.org/queries/search?q=kikar)
